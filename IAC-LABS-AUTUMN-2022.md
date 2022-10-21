@@ -5,7 +5,8 @@ In line 13 the value of enable is added to the count value. The syntax means tha
 ![](https://github.com/J3T21/Lab1-Counter/blob/master/images/counter_inners.jpg)
 Testbench![](https://github.com/J3T21/Lab1-Counter/blob/master/images/counter_tb.jpg)
 ## Challenges
-### 1. Modify testbench to stop counting for 3 cycles when 0x9: this requires the enable to be set to 0 once the value of 0x9 is reached and then set to 1 after 3 cycles. This is how I implemented this in the C++ testbench
+### 1. Modify testbench to stop counting for 3 cycles when 0x9: this requires the enable to be set to 0 once the value of 0x9 is reached and then set to 1 after 3 cycles. 
+This is how I implemented this in the C++ testbench
 ![image](https://user-images.githubusercontent.com/116262930/197187191-7bbd5ffd-c462-4b90-8591-44e29e81b1ff.png)
 This adds a condition that in between the 13th and 16th clock cycle the enable is set to 0 (this is when the counter is 0x9). It also delays the reset so the counter continues until the 20th clock cycle is reached (value = 0xD)
 ![](https://user-images.githubusercontent.com/116262930/197186836-8c7e8b87-3c97-4c88-b763-7e33bf230674.png)
