@@ -17,6 +17,7 @@ This task requires changing the always_ff@ function to also apply when the reset
 ![Asynchronous reset](https://user-images.githubusercontent.com/116262930/197189772-111b912a-cc24-4ca8-8f3d-0259798c1c60.png)
 ![Synchronous reset](https://user-images.githubusercontent.com/116262930/197190173-754e582f-4572-4312-bc76-408e6fae94a3.png)
 In the Async version the count can reset on the falling edge of the clock whereas the sync version has to wait until the next rising clock edge.
+# Task 2 Vbuddy
 
 
 
