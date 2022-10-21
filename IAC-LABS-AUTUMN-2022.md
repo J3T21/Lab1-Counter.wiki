@@ -10,6 +10,7 @@ Testbench![](https://github.com/J3T21/Lab1-Counter/blob/master/images/counter_tb
 ![image](https://user-images.githubusercontent.com/116262930/197187191-7bbd5ffd-c462-4b90-8591-44e29e81b1ff.png)
 This adds a condition that in between the 13th and 16th clock cycle the enable is set to 0 (this is when the counter is 0x9). It also delays the reset so the counter continues until the 20th clock cycle is reached (value = 0xD)
 ![](https://user-images.githubusercontent.com/116262930/197186836-8c7e8b87-3c97-4c88-b763-7e33bf230674.png)
+
 # 2.Asynchronous reset
 ![](https://user-images.githubusercontent.com/116262930/197188991-648700fb-1f58-4782-8b09-54c37ff6b645.png)
 This task requires changing the always_ff@ function to also apply when the reset has a positive edge which means the reset can happen at any time whenever the reset is asserted.
